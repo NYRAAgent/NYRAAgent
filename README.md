@@ -1,3 +1,5 @@
+![NYRA](banner-palette.webp)
+
 <p align="center"><img src="assets/avatar.png" width="120" alt="NYRA"></p>
 
 # NYRA
