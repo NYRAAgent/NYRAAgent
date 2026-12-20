@@ -1,7 +1,5 @@
 ![NYRA](assets/banner-nyra.png)
 
-<p align="center"><img src="assets/nyra-logo.png" width="120" alt="NYRA"></p>
-
 # NYRA
 
 Autonomous trading agent. Reads the market, decides under hard rules, logs every call.
