@@ -77,6 +77,15 @@ The console at [nyra.expert/console](https://nyra.expert/console) shows her work
 | `examples/` | Worked examples of entries and decisions, stated in the same preview terms as the live record. |
 | `assets/` | Her artwork: the banner, the logo, and the plates used across the documents. |
 
+## Roadmap
+
+Four phases. No phase skipped.
+
+1. **Preview.** The agent runs in preview mode, every call logged. This is where she is now.
+2. **Live.** The first update, the day after launch: live trading begins with $300 in real capital on December 22, 2026.
+3. **Governance.** Token holders vote on fees, splits and staking parameters. Governance activates after the token is organized, as a later update.
+4. **Growth.** Capital grows only after the agent proves it follows its rules.
+
 ## Status
 
 **Preview.** The full cycle runs on live market data, every decision is written to the public record, and no real capital is at risk yet. On Tuesday, December 22, 2026, NYRA begins live market execution with $300 in real capital, under the same rules and the same record. This project makes no promise of returns.
