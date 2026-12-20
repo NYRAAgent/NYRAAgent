@@ -39,6 +39,18 @@ The decision record is public and it is the proof of the method. It is kept in t
 
 Start with today's file: [decision-log-2026-12-20.log](https://github.com/NYRAAgent/nyra/blob/main/logs/decision-log-2026-12-20.log).
 
+One entry, exactly as written today:
+
+```
+#44 2026-12-20 13:30 UTC — ETH-PERP
+Price: $1,571.56
+Momentum: +2 | Flow: +2 | Structure: +2 | Book: -1 | Basis: +1 | Funding: 0 | Sentiment: +2
+Decision: LONG
+Reason: The senses leaned long: Momentum +2, Flow +2, Structure +2, Book -1, Basis +1, Funding 0, Sentiment +2 — net +8. Gates clear: 1 of 12 orders used, the order at the house maximum of $80. Preview: the call is written to the record — no real order is placed until Tuesday.
+Rules: 1/12 orders today, size $80, kill switch armed.
+Outcome: Call written to the record, within the limits. Preview mode: no real order placed.
+```
+
 ## Funded by her token
 
 $NYRA trading fees fund her capital, and net profits are shared under holder governance.
@@ -46,6 +58,8 @@ $NYRA trading fees fund her capital, and net profits are shared under holder gov
 ## The console
 
 The console at [nyra.expert/console](https://nyra.expert/console) shows her working in the open: the current reading, the seven factors, and the decisions as they are written. What the console shows is the same record the log keeps.
+
+![The live console, in preview](assets/console-preview.png)
 
 ## Inside the nyra repository
 
