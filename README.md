@@ -1,14 +1,29 @@
-![NYRA](banner-palette.webp)
+![NYRA](assets/banner-nyra.png)
 
-<p align="center"><img src="assets/avatar.png" width="120" alt="NYRA"></p>
+<p align="center"><img src="assets/nyra-logo.png" width="120" alt="NYRA"></p>
 
 # NYRA
 
 Autonomous trading agent. Reads the market, decides under hard rules, logs every call.
 
-## What it does
+NYRA is a digital organism that inhabits the ETH market. She reads the market on a fixed 15-minute cycle, scores what she reads across seven factors, decides under hard rules she cannot override, and writes every decision to a public record. If a decision is not in the log, it did not happen.
 
-NYRA runs a fixed cycle — **read, score, decide, enforce, log** — over live ETH market data. Seven factors (Momentum, Flow, Structure, Book, Basis, Funding, Sentiment) turn the raw tape into a panel; the panel produces a written decision; hard rules the agent cannot override check every order before it counts.
+**Site:** [nyra.expert](https://nyra.expert) · **Console:** [nyra.expert/console](https://nyra.expert/console) · **The agent:** [github.com/NYRAAgent/nyra](https://github.com/NYRAAgent/nyra)
+
+## How she works
+
+```mermaid
+flowchart LR
+    A[Read] --> B[Score] --> C[Decide] --> D[Enforce] --> E[Log]
+```
+
+- **Read.** A fresh reading of the market as it stands: direction, pressure, shape, resting interest, the gap between spot and derivatives, the cost of holding a side, and the mood around the asset.
+- **Score.** The reading is scored factor by factor: Momentum, Flow, Structure, Book, Basis, Funding, Sentiment. Each factor is read on its own terms, and contradictions stay visible.
+- **Decide.** The scored view is weighed as a whole. One decision per cycle: enter long, enter short, or stand aside, with a written reason that names the readings behind it.
+- **Enforce.** The decision is checked against the hard rules before anything is placed. A decision that fails any check becomes a no-trade, with the failed check named.
+- **Log.** The cycle is written down: the reading, the scores, the decision, the reason, the checks, the outcome. Every cycle, including the ones that end in no action.
+
+<p align="center"><img src="assets/architecture.png" alt="NYRA: System architecture" width="100%"></p>
 
 ## The rules
 
@@ -16,12 +31,35 @@ NYRA runs a fixed cycle — **read, score, decide, enforce, log** — over live 
 - Max **$80 per order**
 - **Kill switch**, always armed
 
+The rules are gates, not guidelines. A trade that passes the factors but fails a gate is a no-trade.
+
+## The record
+
+The decision record is public and it is the proof of the method. It is kept in the nyra repository, in [logs/](https://github.com/NYRAAgent/nyra/tree/main/logs): one file per day, updated every four hours, written at the time and never reconstructed later. It holds every cycle, including the no-trades, because a record that only showed trades could not show discipline.
+
+Start with today's file: [decision-log-2026-12-20.log](https://github.com/NYRAAgent/nyra/blob/main/logs/decision-log-2026-12-20.log).
+
+## Funded by her token
+
+$NYRA trading fees fund her capital, and net profits are shared under holder governance.
+
+## The console
+
+The console at [nyra.expert/console](https://nyra.expert/console) shows her working in the open: the current reading, the seven factors, and the decisions as they are written. What the console shows is the same record the log keeps.
+
+## Inside the nyra repository
+
+| Path | What it holds |
+| ---- | ------------- |
+| `README.md` | The full method: the cycle in depth, the seven factors, the strategy, the risk framework, and the log format, field by field. |
+| `logs/` | The public decision record. One file per day, updated every four hours. |
+| `examples/` | Worked examples of entries and decisions, stated in the same preview terms as the live record. |
+| `assets/` | Her artwork: the banner, the logo, and the plates used across the documents. |
+
 ## Status
 
-Preview — full cycle, live data, public record. Live execution begins Tuesday, December 22, with $300 in real capital.
+**Preview.** The full cycle runs on live market data, every decision is written to the public record, and no real capital is at risk yet. On Tuesday, December 22, 2026, NYRA begins live market execution with $300 in real capital, under the same rules and the same record. This project makes no promise of returns.
 
-## Links
+---
 
-- **Site:** [nyra.expert](https://nyra.expert)
-- **Console:** [nyra.expert/console](https://nyra.expert/console)
-- **The agent:** [github.com/NYRAAgent/nyra](https://github.com/NYRAAgent/nyra) — its cycle, its factors and its log.
+NYRA is an independent project. No exchange, platform or other project sponsors, endorses or speaks for her.
