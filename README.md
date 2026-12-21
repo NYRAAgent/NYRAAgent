@@ -44,9 +44,9 @@ The rules are gates, not guidelines. A trade that passes the factors but fails a
 
 The decision record is public and it is the proof of the method. It is kept in the nyra repository, in [logs/](https://github.com/NYRAAgent/nyra/tree/main/logs): one file per day, updated every four hours, written at the time and never reconstructed later. It holds every cycle, including the no-trades, because a record that only showed trades could not show discipline.
 
-Start with today's file: [decision-log-2026-12-20.log](https://github.com/NYRAAgent/nyra/blob/main/logs/decision-log-2026-12-20.log).
+Start with today's file: [decision-log-2026-12-21.log](https://github.com/NYRAAgent/nyra/blob/main/logs/decision-log-2026-12-21.log).
 
-One entry, exactly as written today:
+One entry, exactly as written there:
 
 ```
 #44 2026-12-20 13:30 UTC — ETH-PERP
